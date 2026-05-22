@@ -1,0 +1,6 @@
+{
+  "name": "Belajar Islam",
+  "description": "Aplikasi edukasi Islami modern yang mengutamakan kedamaian, kemudahan, dan multimedia interaktif untuk belajar Islam dan quran.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
